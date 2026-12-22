@@ -6,13 +6,11 @@ skill-profile overlap with a saved TF-IDF + LinearSVC pipeline, alongside a
 skill dictionary, career reference profiles, and observed skill frequencies.
 
 ## Run locally
-
-In the existing Anaconda environment on Windows:
+Install dependencies and launch the Streamlit app:
 
 ```bash
-conda activate base
-python -m streamlit run app\app.py
-```
+pip install -r requirements.txt
+streamlit run app/app.py
 
 The application expects the saved artifacts in `models/`. It does not retrain the
 model or modify the datasets and notebooks.
