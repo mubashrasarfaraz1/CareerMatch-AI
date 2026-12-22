@@ -1,0 +1,6 @@
+Career,Detected Skills,Matched Skills,Missing Skills,Skill Match (%),Jaccard Similarity
+Java Developer,8,8,2,80.0,0.8
+Database,6,6,4,60.0,0.6
+Business Analyst,6,6,4,60.0,0.6
+Testing,6,6,4,60.0,0.6
+ETL Developer,6,6,4,60.0,0.6

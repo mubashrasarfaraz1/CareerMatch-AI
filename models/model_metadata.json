@@ -1,0 +1,14 @@
+{
+    "model_name": "SVM",
+    "categories": [
+        "Business Analyst",
+        "Database",
+        "ETL Developer",
+        "Java Developer",
+        "Testing"
+    ],
+    "total_records": 1655,
+    "training_records": 1352,
+    "testing_records": 303,
+    "sklearn_version": "1.9.0"
+}

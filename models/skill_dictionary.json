@@ -1,0 +1,355 @@
+{
+    "Java": [
+        "java"
+    ],
+    "Spring Boot": [
+        "spring boot",
+        "springboot"
+    ],
+    "Spring Framework": [
+        "spring framework",
+        "spring mvc",
+        "spring"
+    ],
+    "Hibernate": [
+        "hibernate"
+    ],
+    "JDBC": [
+        "jdbc"
+    ],
+    "J2EE": [
+        "j2ee",
+        "java ee",
+        "jakarta ee"
+    ],
+    "Maven": [
+        "maven"
+    ],
+    "Gradle": [
+        "gradle"
+    ],
+    "REST API": [
+        "rest api",
+        "restful api",
+        "restful services"
+    ],
+    "Microservices": [
+        "microservices",
+        "micro services"
+    ],
+    "OOP": [
+        "oop",
+        "object oriented programming",
+        "object-oriented programming"
+    ],
+    "SQL": [
+        "sql",
+        "structured query language"
+    ],
+    "MySQL": [
+        "mysql"
+    ],
+    "PostgreSQL": [
+        "postgresql",
+        "postgres"
+    ],
+    "Oracle": [
+        "oracle database",
+        "oracle db",
+        "oracle"
+    ],
+    "SQL Server": [
+        "sql server",
+        "mssql",
+        "ms sql"
+    ],
+    "PL/SQL": [
+        "pl/sql",
+        "plsql",
+        "pl sql"
+    ],
+    "MongoDB": [
+        "mongodb",
+        "mongo db"
+    ],
+    "Database Administration": [
+        "database administration",
+        "database administrator",
+        "dba"
+    ],
+    "Database Design": [
+        "database design"
+    ],
+    "Query Optimization": [
+        "query optimization",
+        "query tuning",
+        "sql tuning"
+    ],
+    "Backup and Recovery": [
+        "backup and recovery",
+        "database backup",
+        "disaster recovery"
+    ],
+    "Performance Tuning": [
+        "performance tuning"
+    ],
+    "RMAN": [
+        "rman"
+    ],
+    "Cassandra": [
+        "cassandra"
+    ],
+    "Business Analysis": [
+        "business analysis"
+    ],
+    "Requirements Gathering": [
+        "requirements gathering",
+        "requirement gathering",
+        "requirements elicitation",
+        "requirements analysis"
+    ],
+    "Business Process Modeling": [
+        "business process modeling",
+        "business process modelling",
+        "process mapping",
+        "bpmn"
+    ],
+    "BRD": [
+        "brd",
+        "business requirements document"
+    ],
+    "FRD": [
+        "frd",
+        "functional requirements document"
+    ],
+    "UML": [
+        "uml",
+        "unified modeling language"
+    ],
+    "Stakeholder Management": [
+        "stakeholder management",
+        "stakeholder engagement"
+    ],
+    "Gap Analysis": [
+        "gap analysis"
+    ],
+    "Agile": [
+        "agile"
+    ],
+    "Scrum": [
+        "scrum"
+    ],
+    "UAT": [
+        "uat",
+        "user acceptance testing"
+    ],
+    "Excel": [
+        "microsoft excel",
+        "ms excel",
+        "excel"
+    ],
+    "Power BI": [
+        "power bi",
+        "powerbi"
+    ],
+    "Tableau": [
+        "tableau"
+    ],
+    "Visio": [
+        "visio"
+    ],
+    "Data Analysis": [
+        "data analysis",
+        "data analytics"
+    ],
+    "Documentation": [
+        "documentation"
+    ],
+    "Communication": [
+        "communication skills"
+    ],
+    "Software Testing": [
+        "software testing"
+    ],
+    "Manual Testing": [
+        "manual testing"
+    ],
+    "Automation Testing": [
+        "automation testing",
+        "automated testing",
+        "test automation"
+    ],
+    "Selenium": [
+        "selenium",
+        "selenium webdriver"
+    ],
+    "Cypress": [
+        "cypress"
+    ],
+    "Playwright": [
+        "playwright"
+    ],
+    "JUnit": [
+        "junit"
+    ],
+    "TestNG": [
+        "testng"
+    ],
+    "Postman": [
+        "postman"
+    ],
+    "API Testing": [
+        "api testing",
+        "web service testing"
+    ],
+    "Regression Testing": [
+        "regression testing"
+    ],
+    "Functional Testing": [
+        "functional testing"
+    ],
+    "Performance Testing": [
+        "performance testing",
+        "load testing"
+    ],
+    "Test Cases": [
+        "test case",
+        "test cases",
+        "test scenarios"
+    ],
+    "Defect Tracking": [
+        "defect tracking",
+        "bug tracking",
+        "defect reporting"
+    ],
+    "Quality Assurance": [
+        "quality assurance",
+        "qa"
+    ],
+    "JMeter": [
+        "jmeter"
+    ],
+    "LoadRunner": [
+        "loadrunner"
+    ],
+    "ETL": [
+        "etl",
+        "extract transform load"
+    ],
+    "Informatica": [
+        "informatica",
+        "powercenter"
+    ],
+    "SSIS": [
+        "ssis",
+        "sql server integration services"
+    ],
+    "Talend": [
+        "talend"
+    ],
+    "Data Warehousing": [
+        "data warehouse",
+        "data warehousing",
+        "datawarehouse"
+    ],
+    "Data Integration": [
+        "data integration"
+    ],
+    "Data Transformation": [
+        "data transformation"
+    ],
+    "Data Modeling": [
+        "data modeling",
+        "data modelling"
+    ],
+    "Data Mapping": [
+        "data mapping"
+    ],
+    "Data Migration": [
+        "data migration"
+    ],
+    "Apache Spark": [
+        "apache spark",
+        "pyspark"
+    ],
+    "Apache Airflow": [
+        "apache airflow",
+        "airflow"
+    ],
+    "Snowflake": [
+        "snowflake"
+    ],
+    "Databricks": [
+        "databricks"
+    ],
+    "Data Quality": [
+        "data quality"
+    ],
+    "Data Pipelines": [
+        "data pipeline",
+        "data pipelines"
+    ],
+    "Azure Data Factory": [
+        "azure data factory"
+    ],
+    "Python": [
+        "python"
+    ],
+    "JavaScript": [
+        "javascript"
+    ],
+    "HTML": [
+        "html",
+        "html5"
+    ],
+    "CSS": [
+        "css",
+        "css3"
+    ],
+    "Git": [
+        "git",
+        "github",
+        "gitlab"
+    ],
+    "Docker": [
+        "docker"
+    ],
+    "Kubernetes": [
+        "kubernetes",
+        "k8s"
+    ],
+    "AWS": [
+        "aws",
+        "amazon web services"
+    ],
+    "Azure": [
+        "azure",
+        "microsoft azure"
+    ],
+    "Linux": [
+        "linux"
+    ],
+    "Jenkins": [
+        "jenkins"
+    ],
+    "CI/CD": [
+        "ci/cd",
+        "continuous integration",
+        "continuous delivery"
+    ],
+    "JIRA": [
+        "jira"
+    ],
+    "SDLC": [
+        "sdlc",
+        "software development life cycle"
+    ],
+    "Shell Scripting": [
+        "shell scripting",
+        "bash scripting"
+    ],
+    "Problem Solving": [
+        "problem solving",
+        "problem-solving"
+    ]
+}

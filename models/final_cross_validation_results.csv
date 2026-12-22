@@ -1,0 +1,5 @@
+Model,CV Macro F1,CV Std,Best Parameters
+SVM,0.9754921042048407,0.009035934454603977,"{'model__C': 10, 'model__class_weight': None, 'tfidf__ngram_range': (1, 2)}"
+Logistic Regression,0.9750908664874701,0.010982334310890999,"{'model__C': 10, 'model__class_weight': 'balanced', 'tfidf__ngram_range': (1, 2)}"
+Naive Bayes,0.9543997389525073,0.02285278082571791,"{'model__alpha': 0.1, 'tfidf__ngram_range': (1, 2)}"
+Dummy Classifier,0.09023895641648483,0.008693007996947263,Most Frequent

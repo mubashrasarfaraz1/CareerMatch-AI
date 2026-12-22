@@ -1,0 +1,62 @@
+{
+    "Java Developer": [
+        "Java",
+        "Spring Framework",
+        "Spring Boot",
+        "Agile",
+        "AWS",
+        "Microservices",
+        "SQL",
+        "Git",
+        "Problem Solving",
+        "CI/CD"
+    ],
+    "Database": [
+        "Database Administration",
+        "SQL",
+        "Performance Tuning",
+        "Oracle",
+        "SQL Server",
+        "Backup and Recovery",
+        "Documentation",
+        "Problem Solving",
+        "Communication",
+        "Azure"
+    ],
+    "Business Analyst": [
+        "Documentation",
+        "Agile",
+        "Problem Solving",
+        "Communication",
+        "Excel",
+        "SQL",
+        "Business Analysis",
+        "Data Analysis",
+        "Requirements Gathering",
+        "JIRA"
+    ],
+    "Testing": [
+        "Quality Assurance",
+        "Automation Testing",
+        "Agile",
+        "Test Cases",
+        "Selenium",
+        "Communication",
+        "Software Testing",
+        "JIRA",
+        "Java",
+        "Python"
+    ],
+    "ETL Developer": [
+        "ETL",
+        "SQL",
+        "Python",
+        "Data Warehousing",
+        "Informatica",
+        "AWS",
+        "Azure",
+        "Oracle",
+        "Agile",
+        "SQL Server"
+    ]
+}

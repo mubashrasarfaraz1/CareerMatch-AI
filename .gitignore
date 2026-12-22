@@ -1,0 +1,16 @@
+.streamlit/secrets.toml
+.env
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+datasets/
+backup/
+reports/
+Resume/
+*.pdf
+*.log

@@ -1,0 +1,362 @@
+Category,Skill,Frequency,Total_Jobs,Percentage
+Business Analyst,Documentation,234,621,37.68
+Business Analyst,Agile,211,621,33.98
+Business Analyst,Problem Solving,172,621,27.7
+Business Analyst,Communication,166,621,26.73
+Business Analyst,Excel,166,621,26.73
+Business Analyst,SQL,157,621,25.28
+Business Analyst,Business Analysis,136,621,21.9
+Business Analyst,Data Analysis,122,621,19.65
+Business Analyst,Requirements Gathering,106,621,17.07
+Business Analyst,JIRA,101,621,16.26
+Business Analyst,Quality Assurance,79,621,12.72
+Business Analyst,UAT,77,621,12.4
+Business Analyst,Test Cases,76,621,12.24
+Business Analyst,Visio,71,621,11.43
+Business Analyst,Scrum,70,621,11.27
+Business Analyst,Power BI,58,621,9.34
+Business Analyst,SDLC,48,621,7.73
+Business Analyst,Tableau,44,621,7.09
+Business Analyst,Oracle,39,621,6.28
+Business Analyst,Business Process Modeling,35,621,5.64
+Business Analyst,Python,32,621,5.15
+Business Analyst,Azure,27,621,4.35
+Business Analyst,Data Warehousing,23,621,3.7
+Business Analyst,SQL Server,20,621,3.22
+Business Analyst,AWS,18,621,2.9
+Business Analyst,Data Modeling,17,621,2.74
+Business Analyst,Stakeholder Management,15,621,2.42
+Business Analyst,Data Quality,14,621,2.25
+Business Analyst,Gap Analysis,14,621,2.25
+Business Analyst,Data Integration,13,621,2.09
+Business Analyst,ETL,13,621,2.09
+Business Analyst,Functional Testing,13,621,2.09
+Business Analyst,HTML,13,621,2.09
+Business Analyst,Java,12,621,1.93
+Business Analyst,Data Mapping,11,621,1.77
+Business Analyst,BRD,9,621,1.45
+Business Analyst,JavaScript,8,621,1.29
+Business Analyst,PL/SQL,8,621,1.29
+Business Analyst,Automation Testing,7,621,1.13
+Business Analyst,Data Migration,7,621,1.13
+Business Analyst,Regression Testing,7,621,1.13
+Business Analyst,Snowflake,7,621,1.13
+Business Analyst,UML,7,621,1.13
+Business Analyst,CI/CD,6,621,0.97
+Business Analyst,Git,6,621,0.97
+Business Analyst,SSIS,5,621,0.81
+Business Analyst,Informatica,4,621,0.64
+Business Analyst,MySQL,4,621,0.64
+Business Analyst,Postman,4,621,0.64
+Business Analyst,Selenium,4,621,0.64
+Business Analyst,CSS,3,621,0.48
+Business Analyst,Data Transformation,3,621,0.48
+Business Analyst,REST API,3,621,0.48
+Business Analyst,Azure Data Factory,2,621,0.32
+Business Analyst,Backup and Recovery,2,621,0.32
+Business Analyst,Database Administration,2,621,0.32
+Business Analyst,Database Design,2,621,0.32
+Business Analyst,Databricks,2,621,0.32
+Business Analyst,Defect Tracking,2,621,0.32
+Business Analyst,Docker,2,621,0.32
+Business Analyst,Kubernetes,2,621,0.32
+Business Analyst,Manual Testing,2,621,0.32
+Business Analyst,Performance Testing,2,621,0.32
+Business Analyst,API Testing,1,621,0.16
+Business Analyst,Data Pipelines,1,621,0.16
+Business Analyst,FRD,1,621,0.16
+Business Analyst,JMeter,1,621,0.16
+Business Analyst,Jenkins,1,621,0.16
+Business Analyst,Linux,1,621,0.16
+Business Analyst,LoadRunner,1,621,0.16
+Business Analyst,Microservices,1,621,0.16
+Business Analyst,MongoDB,1,621,0.16
+Business Analyst,Performance Tuning,1,621,0.16
+Business Analyst,PostgreSQL,1,621,0.16
+Business Analyst,Query Optimization,1,621,0.16
+Business Analyst,Software Testing,1,621,0.16
+Business Analyst,Spring Framework,1,621,0.16
+Business Analyst,Talend,1,621,0.16
+Database,Database Administration,180,262,68.7
+Database,SQL,170,262,64.89
+Database,Performance Tuning,110,262,41.98
+Database,Oracle,97,262,37.02
+Database,SQL Server,92,262,35.11
+Database,Backup and Recovery,75,262,28.63
+Database,Documentation,68,262,25.95
+Database,Problem Solving,64,262,24.43
+Database,Communication,56,262,21.37
+Database,Azure,50,262,19.08
+Database,AWS,49,262,18.7
+Database,Database Design,48,262,18.32
+Database,Linux,48,262,18.32
+Database,PostgreSQL,45,262,17.18
+Database,ETL,41,262,15.65
+Database,Python,38,262,14.5
+Database,Data Modeling,31,262,11.83
+Database,Agile,28,262,10.69
+Database,PL/SQL,28,262,10.69
+Database,MySQL,27,262,10.31
+Database,SSIS,27,262,10.31
+Database,Data Warehousing,22,262,8.4
+Database,Query Optimization,22,262,8.4
+Database,Git,21,262,8.02
+Database,Shell Scripting,18,262,6.87
+Database,Cassandra,17,262,6.49
+Database,Data Analysis,17,262,6.49
+Database,CI/CD,16,262,6.11
+Database,Data Migration,16,262,6.11
+Database,MongoDB,16,262,6.11
+Database,Java,13,262,4.96
+Database,Power BI,11,262,4.2
+Database,Scrum,11,262,4.2
+Database,Data Integration,10,262,3.82
+Database,Data Quality,9,262,3.44
+Database,Snowflake,9,262,3.44
+Database,Data Pipelines,8,262,3.05
+Database,Excel,8,262,3.05
+Database,JIRA,8,262,3.05
+Database,Jenkins,8,262,3.05
+Database,Quality Assurance,8,262,3.05
+Database,RMAN,8,262,3.05
+Database,Kubernetes,7,262,2.67
+Database,Docker,6,262,2.29
+Database,Informatica,6,262,2.29
+Database,SDLC,6,262,2.29
+Database,Tableau,6,262,2.29
+Database,Azure Data Factory,5,262,1.91
+Database,JavaScript,5,262,1.91
+Database,Business Analysis,4,262,1.53
+Database,CSS,4,262,1.53
+Database,Data Transformation,2,262,0.76
+Database,Databricks,2,262,0.76
+Database,Performance Testing,2,262,0.76
+Database,Requirements Gathering,2,262,0.76
+Database,Talend,2,262,0.76
+Database,UML,2,262,0.76
+Database,Visio,2,262,0.76
+Database,Apache Airflow,1,262,0.38
+Database,Apache Spark,1,262,0.38
+Database,BRD,1,262,0.38
+Database,Cypress,1,262,0.38
+Database,HTML,1,262,0.38
+Database,Microservices,1,262,0.38
+Database,OOP,1,262,0.38
+Database,REST API,1,262,0.38
+Database,Spring Boot,1,262,0.38
+Database,Spring Framework,1,262,0.38
+Database,UAT,1,262,0.38
+ETL Developer,ETL,44,48,91.67
+ETL Developer,SQL,37,48,77.08
+ETL Developer,Python,25,48,52.08
+ETL Developer,Data Warehousing,24,48,50.0
+ETL Developer,Informatica,19,48,39.58
+ETL Developer,AWS,17,48,35.42
+ETL Developer,Azure,17,48,35.42
+ETL Developer,Oracle,14,48,29.17
+ETL Developer,Agile,13,48,27.08
+ETL Developer,SQL Server,13,48,27.08
+ETL Developer,Power BI,11,48,22.92
+ETL Developer,Snowflake,10,48,20.83
+ETL Developer,Data Analysis,9,48,18.75
+ETL Developer,Data Integration,9,48,18.75
+ETL Developer,Problem Solving,9,48,18.75
+ETL Developer,SSIS,9,48,18.75
+ETL Developer,Tableau,9,48,18.75
+ETL Developer,Data Modeling,8,48,16.67
+ETL Developer,Data Quality,7,48,14.58
+ETL Developer,Documentation,7,48,14.58
+ETL Developer,Git,7,48,14.58
+ETL Developer,Shell Scripting,7,48,14.58
+ETL Developer,Communication,6,48,12.5
+ETL Developer,Quality Assurance,6,48,12.5
+ETL Developer,Data Pipelines,5,48,10.42
+ETL Developer,Java,5,48,10.42
+ETL Developer,SDLC,5,48,10.42
+ETL Developer,UAT,5,48,10.42
+ETL Developer,Linux,4,48,8.33
+ETL Developer,PL/SQL,4,48,8.33
+ETL Developer,Performance Tuning,4,48,8.33
+ETL Developer,PostgreSQL,4,48,8.33
+ETL Developer,Scrum,4,48,8.33
+ETL Developer,Talend,4,48,8.33
+ETL Developer,Azure Data Factory,3,48,6.25
+ETL Developer,Data Mapping,3,48,6.25
+ETL Developer,CI/CD,2,48,4.17
+ETL Developer,Database Design,2,48,4.17
+ETL Developer,Test Cases,2,48,4.17
+ETL Developer,Apache Airflow,1,48,2.08
+ETL Developer,Automation Testing,1,48,2.08
+ETL Developer,Business Analysis,1,48,2.08
+ETL Developer,Cassandra,1,48,2.08
+ETL Developer,Data Migration,1,48,2.08
+ETL Developer,Data Transformation,1,48,2.08
+ETL Developer,Database Administration,1,48,2.08
+ETL Developer,Databricks,1,48,2.08
+ETL Developer,Docker,1,48,2.08
+ETL Developer,J2EE,1,48,2.08
+ETL Developer,JIRA,1,48,2.08
+ETL Developer,JavaScript,1,48,2.08
+ETL Developer,Jenkins,1,48,2.08
+ETL Developer,Kubernetes,1,48,2.08
+ETL Developer,MongoDB,1,48,2.08
+ETL Developer,MySQL,1,48,2.08
+ETL Developer,Query Optimization,1,48,2.08
+ETL Developer,REST API,1,48,2.08
+ETL Developer,Requirements Gathering,1,48,2.08
+ETL Developer,Selenium,1,48,2.08
+ETL Developer,Visio,1,48,2.08
+Java Developer,Java,342,354,96.61
+Java Developer,Spring Framework,218,354,61.58
+Java Developer,Spring Boot,169,354,47.74
+Java Developer,Agile,145,354,40.96
+Java Developer,AWS,128,354,36.16
+Java Developer,Microservices,123,354,34.75
+Java Developer,SQL,117,354,33.05
+Java Developer,Git,103,354,29.1
+Java Developer,Problem Solving,96,354,27.12
+Java Developer,CI/CD,93,354,26.27
+Java Developer,J2EE,92,354,25.99
+Java Developer,JavaScript,78,354,22.03
+Java Developer,Jenkins,75,354,21.19
+Java Developer,Kubernetes,69,354,19.49
+Java Developer,Communication,66,354,18.64
+Java Developer,Docker,66,354,18.64
+Java Developer,Oracle,60,354,16.95
+Java Developer,Azure,55,354,15.54
+Java Developer,REST API,53,354,14.97
+Java Developer,Documentation,50,354,14.12
+Java Developer,Python,50,354,14.12
+Java Developer,Scrum,50,354,14.12
+Java Developer,HTML,49,354,13.84
+Java Developer,CSS,48,354,13.56
+Java Developer,Maven,48,354,13.56
+Java Developer,Hibernate,43,354,12.15
+Java Developer,MongoDB,35,354,9.89
+Java Developer,SDLC,35,354,9.89
+Java Developer,JIRA,29,354,8.19
+Java Developer,JUnit,28,354,7.91
+Java Developer,PostgreSQL,28,354,7.91
+Java Developer,Linux,25,354,7.06
+Java Developer,JDBC,24,354,6.78
+Java Developer,OOP,23,354,6.5
+Java Developer,Automation Testing,21,354,5.93
+Java Developer,SQL Server,20,354,5.65
+Java Developer,Quality Assurance,19,354,5.37
+Java Developer,MySQL,18,354,5.08
+Java Developer,Cassandra,17,354,4.8
+Java Developer,PL/SQL,17,354,4.8
+Java Developer,Gradle,16,354,4.52
+Java Developer,Performance Tuning,15,354,4.24
+Java Developer,Shell Scripting,13,354,3.67
+Java Developer,Snowflake,13,354,3.67
+Java Developer,Test Cases,12,354,3.39
+Java Developer,Performance Testing,10,354,2.82
+Java Developer,ETL,8,354,2.26
+Java Developer,Selenium,8,354,2.26
+Java Developer,Data Modeling,7,354,1.98
+Java Developer,Data Analysis,6,354,1.69
+Java Developer,Requirements Gathering,6,354,1.69
+Java Developer,Cypress,5,354,1.41
+Java Developer,Database Design,5,354,1.41
+Java Developer,Excel,5,354,1.41
+Java Developer,UAT,5,354,1.41
+Java Developer,Database Administration,4,354,1.13
+Java Developer,Tableau,4,354,1.13
+Java Developer,UML,4,354,1.13
+Java Developer,Backup and Recovery,3,354,0.85
+Java Developer,Data Pipelines,3,354,0.85
+Java Developer,Power BI,3,354,0.85
+Java Developer,Apache Spark,2,354,0.56
+Java Developer,Data Integration,2,354,0.56
+Java Developer,Data Mapping,2,354,0.56
+Java Developer,Databricks,2,354,0.56
+Java Developer,JMeter,2,354,0.56
+Java Developer,Regression Testing,2,354,0.56
+Java Developer,TestNG,2,354,0.56
+Java Developer,API Testing,1,354,0.28
+Java Developer,Apache Airflow,1,354,0.28
+Java Developer,Azure Data Factory,1,354,0.28
+Java Developer,BRD,1,354,0.28
+Java Developer,Business Analysis,1,354,0.28
+Java Developer,Business Process Modeling,1,354,0.28
+Java Developer,Data Warehousing,1,354,0.28
+Java Developer,Postman,1,354,0.28
+Java Developer,Query Optimization,1,354,0.28
+Java Developer,SSIS,1,354,0.28
+Java Developer,Software Testing,1,354,0.28
+Java Developer,Visio,1,354,0.28
+Testing,Quality Assurance,189,266,71.05
+Testing,Automation Testing,166,266,62.41
+Testing,Agile,141,266,53.01
+Testing,Test Cases,141,266,53.01
+Testing,Selenium,111,266,41.73
+Testing,Communication,83,266,31.2
+Testing,Software Testing,82,266,30.83
+Testing,JIRA,79,266,29.7
+Testing,Java,71,266,26.69
+Testing,Python,69,266,25.94
+Testing,SQL,69,266,25.94
+Testing,Problem Solving,65,266,24.44
+Testing,Documentation,62,266,23.31
+Testing,Scrum,58,266,21.8
+Testing,CI/CD,55,266,20.68
+Testing,Git,47,266,17.67
+Testing,Regression Testing,43,266,16.17
+Testing,API Testing,40,266,15.04
+Testing,Jenkins,37,266,13.91
+Testing,SDLC,35,266,13.16
+Testing,Performance Testing,34,266,12.78
+Testing,Manual Testing,33,266,12.41
+Testing,AWS,32,266,12.03
+Testing,Postman,31,266,11.65
+Testing,JavaScript,30,266,11.28
+Testing,Azure,25,266,9.4
+Testing,Cypress,25,266,9.4
+Testing,UAT,25,266,9.4
+Testing,Functional Testing,24,266,9.02
+Testing,Linux,24,266,9.02
+Testing,Defect Tracking,19,266,7.14
+Testing,TestNG,18,266,6.77
+Testing,Excel,17,266,6.39
+Testing,Playwright,17,266,6.39
+Testing,REST API,17,266,6.39
+Testing,Oracle,15,266,5.64
+Testing,Maven,14,266,5.26
+Testing,Data Analysis,13,266,4.89
+Testing,Docker,13,266,4.89
+Testing,HTML,13,266,4.89
+Testing,ETL,11,266,4.14
+Testing,OOP,11,266,4.14
+Testing,SQL Server,11,266,4.14
+Testing,JMeter,10,266,3.76
+Testing,CSS,9,266,3.38
+Testing,JUnit,9,266,3.38
+Testing,Kubernetes,8,266,3.01
+Testing,Microservices,8,266,3.01
+Testing,Data Quality,7,266,2.63
+Testing,PostgreSQL,7,266,2.63
+Testing,Tableau,6,266,2.26
+Testing,Spring Framework,5,266,1.88
+Testing,Data Warehousing,4,266,1.5
+Testing,Gradle,4,266,1.5
+Testing,Requirements Gathering,4,266,1.5
+Testing,Shell Scripting,4,266,1.5
+Testing,LoadRunner,3,266,1.13
+Testing,MySQL,3,266,1.13
+Testing,SSIS,3,266,1.13
+Testing,Visio,3,266,1.13
+Testing,Backup and Recovery,2,266,0.75
+Testing,Data Transformation,2,266,0.75
+Testing,Informatica,2,266,0.75
+Testing,PL/SQL,2,266,0.75
+Testing,Query Optimization,2,266,0.75
+Testing,Spring Boot,2,266,0.75
+Testing,Stakeholder Management,2,266,0.75
+Testing,Azure Data Factory,1,266,0.38
+Testing,Data Integration,1,266,0.38
+Testing,Data Mapping,1,266,0.38
+Testing,Data Pipelines,1,266,0.38
+Testing,Performance Tuning,1,266,0.38
+Testing,Power BI,1,266,0.38
+Testing,Talend,1,266,0.38
